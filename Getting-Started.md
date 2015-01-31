@@ -11,7 +11,7 @@ To create a new mod select the "New Mod..." option under the File menu or click 
 
 You will now see a blank screen like this:
 
-http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/blank_screen.png
+![screenshot](https://raw.githubusercontent.com/larzm42/dom4editor/master/org.larz.dom4/screenshots/blank_screen.png)
 
 
 ***
@@ -19,7 +19,7 @@ http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/blank_scree
 
 You can either modify an existing object in the game or add new content. Let's modify an existing unit. To add modifications click on the Add... button. You will see this dialog:
 
-http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/addDialog.png
+![screenshot](https://raw.githubusercontent.com/larzm42/dom4editor/master/org.larz.dom4/screenshots/addDialog.png)
 
 
 ***
@@ -27,7 +27,7 @@ http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/addDialog.p
 
 From here you can select the type of object you want to work with. Let's modify an existing monster in the game. So, choose monster from the list. Then you have two choices; *Select Monster* or *New Monster*. Select selects an existing monster, New will create a new monster. Leave Select chosen. Now there are two text entry fields to the right of that. When selecting a monster to modify you can either select it by name or id. If you don't remember the specific name or id you can press the Search button to the right of the text field you want to use. Lets select a monster by id so press the search button to the right of the id field. You get a dialog like this:
 
-http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/searchDialog.png
+![screenshot](https://raw.githubusercontent.com/larzm42/dom4editor/master/org.larz.dom4/screenshots/searchDialog.png)
 
 
 ***
@@ -35,7 +35,7 @@ http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/searchDialo
 
 Choose any monster you like from the list and hit OK. The correct field gets filled in and you can hit OK again to add it to your mod. Your object has now been added to the main screen. It will look something like this:
 
-http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/addedUnit.png
+![screenshot](https://raw.githubusercontent.com/larzm42/dom4editor/master/org.larz.dom4/screenshots/addedUnit.png)
 
 
 ## Modify Content
@@ -45,7 +45,7 @@ The details of the object are displayed on the left side of the screen. Most pro
 
 So, let's say we want the Serpent Lord to travel faster then it currently does. As you can see, the "mapmove" field has a default value of 2. To change this check the box next to mapmove and enter a new value. Like this:
 
-http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/addedUnit2.png
+![screenshot](https://raw.githubusercontent.com/larzm42/dom4editor/master/org.larz.dom4/screenshots/addedUnit2.png)
 
 
 ***
@@ -53,7 +53,7 @@ http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/addedUnit2.
 
 To verify that we have changed the mapmove of the Serpent Lord we can look at the source for our new mod. To see the source for the mod you can either select the "Source" tab at the bottom of the window, or, if you have a large mod and want to jump to a specific place, select an object in the table, right click "Go To Source". You will see source like this:
 
-http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/addedUnitSource.png
+![screenshot](https://raw.githubusercontent.com/larzm42/dom4editor/master/org.larz.dom4/screenshots/addedUnitSource.png)
 
 
 ***
@@ -65,7 +65,7 @@ You can make changes directly to the source or switch back to the details view.
 
 dom4editor is also useful for browsing existing mods to see what has changed. Here is an example of a mod loaded into the editor. 
 
-http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/item.png
+![screenshot](https://raw.githubusercontent.com/larzm42/dom4editor/master/org.larz.dom4/screenshots/item.png)
 
 
 ***
@@ -79,7 +79,7 @@ I have selected the Manual of Water Breathing. As you can see shock resistance h
 
 When on the main view hover the cursor over a keyword to be shown help text (from the modding manual) about that command.
 
-http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/hoverhelp.png
+![screenshot](https://raw.githubusercontent.com/larzm42/dom4editor/master/org.larz.dom4/screenshots/hoverhelp.png)
 
 
 ***
@@ -94,10 +94,10 @@ http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/hoverhelp2.
 
 It's possible while typing in the editor to get autocomplete of keywords. Just press Ctrl-Space and a list of possible options will be shown. You can select from the list to complete the keyword.
 
-http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/autocomplete.png
+![screenshot](https://raw.githubusercontent.com/larzm42/dom4editor/master/org.larz.dom4/screenshots/autocomplete.png)
 
 ### Syntax Errors
 
 When there is an error in the structure of the mod, the error is underlined in the text editor (with popup help). Also, all errors will be displayed in the Problems view with double click taking you from the error name to the line of code in question. All errors also appear in the Problem View which can be opened from the tool bar.
 
-http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/error.png
+![screenshot](https://raw.githubusercontent.com/larzm42/dom4editor/master/org.larz.dom4/screenshots/error.png)
