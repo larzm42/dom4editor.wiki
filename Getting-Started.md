@@ -87,7 +87,7 @@ When on the main view hover the cursor over a keyword to be shown help text (fro
 
 This can also be done in the test editor.
 
-http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/hoverhelp2.png
+![screenshot](https://raw.githubusercontent.com/larzm42/dom4editor/master/org.larz.dom4/screenshots/hoverhelp2.png)
 
 
 ### Auto Complete
