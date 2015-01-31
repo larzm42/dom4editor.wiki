@@ -7,5 +7,4 @@ Download Windows version 1.0 of the application [https://docs.google.com/uc?expo
 Download 64-bit Linux version 1.0 of the application [https://docs.google.com/uc?export=download&confirm=CiCI&id=0B3IGmBe9vPavOVZCb1JHVjVqeTg HERE].
 
 ## Screenshot
-![screenshot](http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/cover.png)
-http://dom4editor.googlecode.com/svn/trunk/org.larz.dom4/screenshots/cover.png
+![screenshot](https://raw.githubusercontent.com/larzm42/dom4editor/master/org.larz.dom4/screenshots/cover.png)
