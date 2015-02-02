@@ -1,5 +1,3 @@
-# Getting Started
-
 This page describes the basic features of dom4editor and how to create a mod.
 
 
